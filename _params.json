@@ -1,0 +1,9 @@
+{
+    "saveFolder": "./data/",
+    "model": "alpha",
+    "deltaT": 1,
+    "dataPoints": 10000,
+    "tmax": 10000000.0,
+    "averages": 10,
+    "integrator": "rk4"
+}
